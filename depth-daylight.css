@@ -1,0 +1,72 @@
+.garden-screen{background-color:#c7e1d1;background-image:url("assets/garden-day.svg");background-size:cover;background-position:calc(50% + var(--parallax-x,0px)) calc(50% + var(--parallax-y,0px));background-attachment:fixed}
+.garden-screen:before{background:linear-gradient(180deg,#f4fcff18 0%,#fff8e50c 43%,#153b2524 100%)}
+.garden-screen:after{content:"";position:absolute;z-index:0;inset:-12%;pointer-events:none;background:radial-gradient(ellipse at 76% 26%,#fff7d31c,transparent 32%),radial-gradient(ellipse at 16% 77%,#f7ffe510,transparent 28%);mix-blend-mode:screen;animation:sun-drift 18s ease-in-out infinite alternate}
+.garden-screen .section-heading .eyebrow{color:#46654b;text-shadow:0 1px 5px #fff9}
+.garden-screen .section-heading h2{color:#38543d;text-shadow:0 2px 9px #fff9}
+.garden-screen .section-heading .soft-text{color:#4e644f;text-shadow:0 1px 6px #fff9}
+.garden-world{perspective:1150px;perspective-origin:50% 74%;transform-style:preserve-3d;overflow:visible}
+.garden-world:before{display:none}
+.flowers{transform-style:preserve-3d}
+.flower-button{transform:translateX(-50%) translateZ(var(--depth,0px)) scale(var(--plant-scale,1));transform-style:preserve-3d;filter:drop-shadow(0 15px 12px #30472e3b);animation:plant-breathe 5.8s ease-in-out infinite;animation-delay:calc(var(--flower-index,0)*-0.31s)}
+.flower-button:nth-child(-n+5){--depth:54px;--plant-scale:.83;filter:drop-shadow(0 22px 19px #30472e42)}
+.flower-button:nth-child(n+6){--depth:-22px;--plant-scale:.86}
+.flower-head{transform-style:preserve-3d;filter:drop-shadow(0 6px 7px #473a2840)}
+.bloom-art{transform-box:fill-box;transform-origin:50% 78%;animation:petal-sway 5.3s ease-in-out infinite;animation-delay:calc(var(--flower-index,0)*-0.27s)}
+.flower-button.bloom,.flower-button.visited{animation-play-state:paused}
+.daisy-art .petal-ring ellipse:nth-child(3n+1){fill:#fffef8}.daisy-art .petal-ring ellipse:nth-child(3n+2){fill:#fff6e3}.daisy-art .petal-ring ellipse:nth-child(3n){fill:#f7e6cf}
+.daisy-art .flower-center{fill:#e8b84c;stroke:#c78f39;stroke-width:1.7;filter:drop-shadow(0 2px 2px #9e723c55)}.daisy-art .center-light{fill:#fff2b4}
+.lily-art .lily-tepals path{fill:#fffdf4;stroke:#d8b4a8;stroke-width:1.2;filter:drop-shadow(0 2px 2px #8b6c5a30)}.lily-art .lily-tepals path:nth-child(2n){fill:#f5d0d3}.lily-art .lily-pollen{fill:#d99d39;filter:drop-shadow(0 1px 1px #76553b77)}
+.rose-art .outer-petals path{fill:#e98998;stroke:#c55f73;stroke-width:1.5;filter:drop-shadow(0 3px 2px #743d4a38)}.rose-art .outer-petals path:nth-child(2n){fill:#f2a7ae}.rose-art .inner-petals path{fill:#f5b9bd;stroke:#d47a88;stroke-width:1}.rose-art .inner-petals path:nth-child(2n){fill:#f9d0cb}.rose-heart{fill:#ffe1d3;stroke:#d78388;stroke-width:1.4}.rose-vein{fill:none;stroke:#d47f86;stroke-width:1.3;stroke-linecap:round}
+.flower-stalk{background:linear-gradient(90deg,#3e7048 0%,#86ae6c 38%,#a5be78 52%,#4f7b4c 100%);box-shadow:1px 1px 3px #29462d70}.leaf{background:linear-gradient(145deg,#c2d58c 0%,#85ad62 50%,#416c45 100%);box-shadow:0 2px 3px #38553655}
+.message-note{background:#fff8e8f5;border-color:#fffdf5;color:#485b42;box-shadow:0 13px 28px #31453150}.message-note:after{background:#fff8e8;border-color:#fffdf5}
+.progress-row{background:#fffdf1ed;color:#465c41}.progress-track{background:#dbe7ca}.progress-track span{background:#77a15f}.progress-hint{background:#4e6945bd;color:#fffdf2}
+.garden-polaroids{position:absolute;inset:0;z-index:2;pointer-events:none}
+.garden-polaroid{position:absolute;top:4px;width:clamp(98px,9vw,126px);margin:0;padding:7px 7px 26px;background:#fffdf6;border:1px solid #e6decc;box-shadow:0 7px 20px #46544238;transform-origin:50% 0;filter:drop-shadow(0 4px 3px #3c493a30)}
+.garden-polaroid img{display:block;width:100%;height:94px;object-fit:cover;object-position:center 36%;border:1px solid #f2eee5}
+.garden-polaroid figcaption{position:absolute;left:4px;right:4px;bottom:5px;color:#9b6571;text-align:center;font:13px/1 var(--hand)}
+.polaroid-ribbon{position:absolute;left:50%;top:-26px;width:1px;height:28px;background:#9d836f}
+.polaroid-ribbon:before{content:"";position:absolute;left:-22px;top:-2px;width:45px;height:12px;border-top:1px solid #9d836f;border-radius:50%}
+.polaroid-left{left:2%;transform:rotate(-7deg)}.polaroid-right{right:2%;transform:rotate(6deg)}
+.garden-world .butterfly{width:46px;height:36px;color:inherit;font-size:0;filter:drop-shadow(0 3px 4px #89616f42);animation:butterfly-drift 9s ease-in-out infinite}
+.garden-world .butterfly svg{display:block;width:100%;height:100%;overflow:visible}
+.garden-world .butterfly .wing{fill:#fff2f2;stroke:#d99cab;stroke-width:1.3}
+.garden-world .butterfly .wing-right{fill:#f8dce7}
+.garden-world .butterfly .butterfly-body{fill:#98746d}
+.garden-world .butterfly .butterfly-antenna{fill:none;stroke:#98746d;stroke-width:1.3;stroke-linecap:round}
+.garden-world .b-two .wing{fill:#e8dff7;stroke:#aa91c6}.garden-world .b-two .wing-right{fill:#f2e7fa}
+.garden-world .b-two{animation-delay:-4.2s}
+@keyframes petal-sway{0%,100%{rotate:-1deg}50%{rotate:1.7deg}}
+@keyframes plant-breathe{0%,100%{translate:0 0}50%{translate:0 -3px}}
+@keyframes sun-drift{0%{transform:translate3d(-.4%,0,0) scale(1)}100%{transform:translate3d(.6%,.3%,0) scale(1.025)}}
+@keyframes butterfly-drift{0%,100%{transform:translate3d(0,0,0) rotate(-7deg)}45%{transform:translate3d(24px,-19px,0) rotate(8deg)}72%{transform:translate3d(7px,-7px,0) rotate(-3deg)}}
+@media(min-width:1000px){.garden-polaroids{display:block}}
+@media(max-width:999px){.garden-polaroids{display:none}}
+@media(max-width:560px){.garden-screen{background-attachment:scroll;background-position:center center}.garden-world{perspective:900px}.flower-button{filter:drop-shadow(0 11px 10px #30472e3b)}.flower-button:nth-child(-n+5){--depth:34px;--plant-scale:.83;filter:drop-shadow(0 16px 15px #30472e50)}.flower-button:nth-child(n+6){--depth:-12px;--plant-scale:.86}.garden-world .butterfly{width:34px;height:27px}}
+/* Keep the stone walk clear: all tappable flowers live in the two side beds. */
+.flower-button:nth-child(1){--x:7%;--top:39%;--base:83%;--bloom-size:88px;--lean:-6deg}
+.flower-button:nth-child(2){--x:20%;--top:27%;--base:75%;--bloom-size:74px;--lean:4deg}
+.flower-button:nth-child(3){--x:29%;--top:50%;--base:93%;--bloom-size:63px;--lean:-3deg}
+.flower-button:nth-child(4){--x:11%;--top:60%;--base:96%;--bloom-size:56px;--lean:6deg}
+.flower-button:nth-child(5){--x:25%;--top:17%;--base:68%;--bloom-size:70px;--lean:-4deg}
+.flower-button:nth-child(6){--x:4%;--top:64%;--base:94%;--bloom-size:49px;--lean:5deg}
+.flower-button:nth-child(7){--x:16%;--top:45%;--base:90%;--bloom-size:65px;--lean:-5deg}
+.flower-button:nth-child(8){--x:30%;--top:67%;--base:97%;--bloom-size:49px;--lean:3deg}
+.flower-button:nth-child(9){--x:22%;--top:67%;--base:97%;--bloom-size:57px;--lean:-2deg}
+.flower-button:nth-child(10){--x:9%;--top:78%;--base:99%;--bloom-size:48px;--lean:5deg}
+.flower-button:nth-child(11){--x:74%;--top:39%;--base:83%;--bloom-size:88px;--lean:5deg}
+.flower-button:nth-child(12){--x:88%;--top:27%;--base:75%;--bloom-size:74px;--lean:-4deg}
+.flower-button:nth-child(13){--x:96%;--top:50%;--base:93%;--bloom-size:63px;--lean:3deg}
+.flower-button:nth-child(14){--x:83%;--top:60%;--base:96%;--bloom-size:56px;--lean:-6deg}
+.flower-button:nth-child(15){--x:75%;--top:17%;--base:68%;--bloom-size:70px;--lean:4deg}
+.flower-button:nth-child(16){--x:98%;--top:64%;--base:94%;--bloom-size:49px;--lean:-5deg}
+.flower-button:nth-child(17){--x:86%;--top:45%;--base:90%;--bloom-size:65px;--lean:5deg}
+.flower-button:nth-child(18){--x:70%;--top:67%;--base:97%;--bloom-size:49px;--lean:-3deg}
+.flower-button:nth-child(19){--x:78%;--top:67%;--base:97%;--bloom-size:57px;--lean:2deg}
+.flower-button:nth-child(20){--x:92%;--top:78%;--base:99%;--bloom-size:48px;--lean:-5deg}
+@media(max-width:560px){
+ .flower-button:nth-child(1){--x:5%;--top:34%;--base:82%;--bloom-size:61px}.flower-button:nth-child(2){--x:18%;--top:23%;--base:73%;--bloom-size:54px}.flower-button:nth-child(3){--x:29%;--top:50%;--base:92%;--bloom-size:46px}.flower-button:nth-child(4){--x:12%;--top:59%;--base:96%;--bloom-size:43px}.flower-button:nth-child(5){--x:24%;--top:12%;--base:66%;--bloom-size:52px}
+ .flower-button:nth-child(6){--x:3%;--top:63%;--base:94%;--bloom-size:39px}.flower-button:nth-child(7){--x:17%;--top:43%;--base:89%;--bloom-size:47px}.flower-button:nth-child(8){--x:30%;--top:68%;--base:97%;--bloom-size:39px}.flower-button:nth-child(9){--x:23%;--top:66%;--base:97%;--bloom-size:42px}.flower-button:nth-child(10){--x:8%;--top:78%;--base:99%;--bloom-size:37px}
+ .flower-button:nth-child(11){--x:75%;--top:34%;--base:82%;--bloom-size:61px}.flower-button:nth-child(12){--x:88%;--top:23%;--base:73%;--bloom-size:54px}.flower-button:nth-child(13){--x:97%;--top:50%;--base:92%;--bloom-size:46px}.flower-button:nth-child(14){--x:84%;--top:59%;--base:96%;--bloom-size:43px}.flower-button:nth-child(15){--x:76%;--top:12%;--base:66%;--bloom-size:52px}
+ .flower-button:nth-child(16){--x:98%;--top:63%;--base:94%;--bloom-size:39px}.flower-button:nth-child(17){--x:83%;--top:43%;--base:89%;--bloom-size:47px}.flower-button:nth-child(18){--x:70%;--top:68%;--base:97%;--bloom-size:39px}.flower-button:nth-child(19){--x:77%;--top:66%;--base:97%;--bloom-size:42px}.flower-button:nth-child(20){--x:92%;--top:78%;--base:99%;--bloom-size:37px}
+}
+@media(prefers-reduced-motion:reduce){.flower-head,.flower-stalk,.bloom-art,.flower-button,.garden-screen:after{animation:none!important}}

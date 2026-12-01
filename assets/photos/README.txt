@@ -1,0 +1,1 @@
+Place Allyzah's original photos here. No photos were provided with the project brief, so this folder contains no replacement or generated portraits. See the project README for adding images to the page or use the in-page “add memories” control for a temporary browser session.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 310" fill="none">
+ <defs>
+  <linearGradient id="golden-fur" x2=".8" y2="1"><stop stop-color="#dda36a"/><stop offset="1" stop-color="#a86443"/></linearGradient>
+  <linearGradient id="soft-fur" x2=".8" y2="1"><stop stop-color="#b47b58"/><stop offset="1" stop-color="#764b3d"/></linearGradient>
+  <linearGradient id="muzzle" x2="0" y2="1"><stop stop-color="#fff1dc"/><stop offset="1" stop-color="#edc9a3"/></linearGradient>
+  <filter id="soft-shadow" x="-25%" y="-25%" width="150%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="3.5"/><feOffset dy="4"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <!-- curled tails resting beside them -->
+ <path d="M130 225c-48 40-91 26-91-10 0-25 27-38 44-20 10 11 3 26-9 26" stroke="#a86443" stroke-width="15" stroke-linecap="round"/>
+ <path d="M310 222c47 39 88 25 87-10 0-24-27-37-43-19-10 11-3 25 8 25" stroke="#805342" stroke-width="15" stroke-linecap="round"/>
+ <g filter="url(#soft-shadow)">
+  <!-- seated bodies and folded legs -->
+  <path d="M119 222c-15-35-2-76 30-91 31-16 69 0 82 31 14 34-2 74-29 91-28 18-68 5-83-31Z" fill="url(#golden-fur)" stroke="#89563d" stroke-width="4"/>
+  <path d="M218 225c-13-34 1-75 31-92 31-18 69-4 84 27 17 34 5 75-22 94-28 20-77 8-93-29Z" fill="url(#soft-fur)" stroke="#69463b" stroke-width="4"/>
+  <path d="M132 230c-24 13-26 45-7 62 19 17 51 12 63-8 10-18 3-38-18-52Z" fill="#bd8054" stroke="#89563d" stroke-width="4"/>
+  <path d="M274 229c27 8 36 37 19 58-17 21-49 20-64 2-14-17-10-38 8-54Z" fill="#8b5a46" stroke="#69463b" stroke-width="4"/>
+  <path d="M143 275q22 9 44-2m73 5q21 10 41-3" stroke="#f3d6b1" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <!-- arms circle around each other -->
+  <path d="M144 157c-27 14-34 39-14 54 23 17 68 12 104-13 22-15 43-19 65-8" stroke="#a86443" stroke-width="25" stroke-linecap="round"/>
+  <path d="M298 151c28 12 37 36 18 53-21 20-66 17-104-6-24-14-45-16-66-4" stroke="#805342" stroke-width="25" stroke-linecap="round"/>
+  <path d="M146 157c-12 8-16 17-13 26m164-32c13 7 18 16 16 25" stroke="#e4b279" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <!-- round ears -->
+  <circle cx="143" cy="94" r="32" fill="#bb8052" stroke="#89563d" stroke-width="4"/>
+  <circle cx="213" cy="90" r="29" fill="#cf925d" stroke="#89563d" stroke-width="4"/>
+  <circle cx="279" cy="90" r="31" fill="#8a5947" stroke="#69463b" stroke-width="4"/>
+  <circle cx="348" cy="101" r="27" fill="#9b654d" stroke="#69463b" stroke-width="4"/>
+  <circle cx="143" cy="94" r="16" fill="#e6b58c"/><circle cx="213" cy="90" r="14" fill="#efc49b"/>
+  <circle cx="279" cy="90" r="16" fill="#d6a181"/><circle cx="348" cy="101" r="13" fill="#d9a889"/>
+  <!-- heads leaning together -->
+  <path d="M129 119c-5-41 18-74 55-79 38-5 67 23 68 61 1 37-24 63-60 64-34 1-59-17-63-46Z" fill="url(#golden-fur)" stroke="#89563d" stroke-width="4"/>
+  <path d="M226 117c-2-40 20-72 57-77 38-5 66 23 66 61 0 37-25 62-61 63-34 1-59-18-62-47Z" fill="url(#soft-fur)" stroke="#69463b" stroke-width="4"/>
+  <!-- warm cheeks and muzzles -->
+  <path d="M143 111c10-21 30-31 51-25 22 5 38 24 38 43-13 19-38 25-60 16-19-7-29-19-29-34Z" fill="url(#muzzle)"/>
+  <path d="M239 110c11-21 31-30 52-24 21 6 36 25 36 44-13 18-38 23-59 14-18-8-28-20-29-34Z" fill="url(#muzzle)"/>
+  <path d="M153 101q9 9 18 0m20 0q8 9 16 1m-30 22q8 7 17 0" stroke="#594239" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M249 100q9 9 18 0m20 0q8 9 16 1m-30 22q8 7 17 0" stroke="#594239" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="151" cy="118" rx="8" ry="4" fill="#e9959b" opacity=".58"/><ellipse cx="218" cy="118" rx="8" ry="4" fill="#e9959b" opacity=".58"/>
+  <ellipse cx="247" cy="117" rx="8" ry="4" fill="#e9959b" opacity=".58"/><ellipse cx="313" cy="117" rx="8" ry="4" fill="#e9959b" opacity=".58"/>
+  <!-- a little daisy clip -->
+  <g transform="translate(137 58)" fill="#fff6e9" stroke="#dc8798" stroke-width="2"><ellipse cy="-9" rx="5" ry="10"/><ellipse cy="-9" rx="5" ry="10" transform="rotate(60)"/><ellipse cy="-9" rx="5" ry="10" transform="rotate(120)"/><ellipse cy="-9" rx="5" ry="10" transform="rotate(180)"/><ellipse cy="-9" rx="5" ry="10" transform="rotate(240)"/><ellipse cy="-9" rx="5" ry="10" transform="rotate(300)"/><circle r="5" fill="#edbd55" stroke="#cf9c43"/></g>
+</g>
+</svg>
+

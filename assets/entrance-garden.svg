@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#443b61"/><stop offset=".38" stop-color="#aa718c"/><stop offset=".73" stop-color="#f3b6ac"/><stop offset="1" stop-color="#ffd9bc"/></linearGradient>
+    <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#63745e"/><stop offset="1" stop-color="#33494a"/></linearGradient>
+    <linearGradient id="path" x2="0" y2="1"><stop stop-color="#e9c5ad"/><stop offset="1" stop-color="#9d7f77"/></linearGradient>
+    <radialGradient id="haze"><stop stop-color="#ffe0ba" stop-opacity=".8"/><stop offset="1" stop-color="#f8a9ae" stop-opacity="0"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+    <g id="blossom"><path d="M0-17C-12-34-25-23-14-9C-34-7-29 10-11 10C-18 29 0 31 3 12C20 27 31 12 15 0C31-13 18-27 4-13C8-33-8-34 0-17Z" fill="#f6b5c5"/><circle r="5" fill="#f6d58a"/></g>
+    <g id="daisy"><g fill="#fff9ee"><ellipse cy="-12" rx="5" ry="11"/><ellipse cy="-12" rx="5" ry="11" transform="rotate(45)"/><ellipse cy="-12" rx="5" ry="11" transform="rotate(90)"/><ellipse cy="-12" rx="5" ry="11" transform="rotate(135)"/></g><circle r="5" fill="#efc46b"/></g>
+    <g id="lamp"><path d="M-20 0h40l-6 12h-28z" fill="#493e55"/><path d="M-15 0v-34h30V0M-20-34h40l-8-12H-12Z" fill="#594757" stroke="#dec19a" stroke-width="3"/><path d="M0-27v-37" stroke="#dec19a" stroke-width="4"/><path d="M-8-3l8-25L8-3z" fill="#ffe6a6" opacity=".95"/><circle cy="-15" r="40" fill="#ffd99b" opacity=".22" filter="url(#glow)"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v1000H0z"/>
+  <ellipse cx="800" cy="520" rx="610" ry="330" fill="url(#haze)"/>
+  <circle cx="1265" cy="148" r="60" fill="#ffe5b4" opacity=".85"/><circle cx="1265" cy="148" r="95" fill="#ffe9c6" opacity=".18" filter="url(#glow)"/>
+  <g fill="#ffe6c2" opacity=".85"><circle cx="256" cy="180" r="3"/><circle cx="430" cy="102" r="2"/><circle cx="1068" cy="202" r="3"/><circle cx="1424" cy="285" r="2"/><circle cx="923" cy="116" r="2"/><path d="m325 292 5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/><path d="m1360 390 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+  <path d="M0 590Q195 405 405 570T825 535t420 35 355-80V1000H0Z" fill="#667468" opacity=".48"/>
+  <path d="M0 690Q210 545 430 660t420-3 400 14 350-28V1000H0Z" fill="#50675d" opacity=".7"/>
+  <!-- Old flowering branches lean in from both sides -->
+  <g fill="none" stroke="#433e4b" stroke-linecap="round">
+    <path stroke-width="42" d="M-35 532Q106 408 116 208T-20 15"/><path stroke-width="18" d="M58 344Q231 315 294 157T402 25"/><path stroke-width="15" d="M34 283Q-20 199 53 111"/>
+    <path stroke-width="39" d="M1645 548q-148-127-158-328t132-210"/><path stroke-width="17" d="M1540 344q-171-30-235-188t-104-133"/><path stroke-width="15" d="M1568 273q54-83-18-165"/>
+  </g>
+  <g fill="#526b5d"><ellipse cx="133" cy="231" rx="61" ry="21" transform="rotate(-43 133 231)"/><ellipse cx="222" cy="300" rx="57" ry="20" transform="rotate(-23 222 300)"/><ellipse cx="256" cy="183" rx="60" ry="19" transform="rotate(-47 256 183)"/><ellipse cx="1453" cy="222" rx="62" ry="20" transform="rotate(42 1453 222)"/><ellipse cx="1362" cy="294" rx="57" ry="20" transform="rotate(22 1362 294)"/><ellipse cx="1330" cy="180" rx="61" ry="20" transform="rotate(47 1330 180)"/></g>
+  <!-- Flowering trellis around the little gate -->
+  <path d="M411 876V520C411 237 588 102 800 102s389 135 389 418v356" fill="none" stroke="#5b554f" stroke-width="26" opacity=".8"/>
+  <path d="M434 878V526C434 267 600 130 800 130s366 137 366 396v352" fill="none" stroke="#8d806e" stroke-width="5" stroke-dasharray="3 12" opacity=".8"/>
+  <g stroke="#617558" stroke-width="5" fill="none"><path d="M433 731q115-33 130-158t100-155q78 25 108-99t133-100q65 45 113 124t117 87q68-17 119 104"/><path d="M450 573q72 41 125 3t83-87m300-240q-11 92 62 135t132 12m-435 189q96 9 152 69t126 30"/></g>
+  <g><use href="#blossom" transform="translate(457 470) scale(1.4)"/><use href="#blossom" transform="translate(514 380) scale(1.05)"/><use href="#blossom" transform="translate(588 300) scale(1.25)"/><use href="#blossom" transform="translate(668 219) scale(1.1)"/><use href="#blossom" transform="translate(769 170) scale(1.15)"/><use href="#blossom" transform="translate(879 169) scale(1.35)"/><use href="#blossom" transform="translate(989 218) scale(1.05)"/><use href="#blossom" transform="translate(1082 299) scale(1.4)"/><use href="#blossom" transform="translate(1152 395) scale(1.1)"/><use href="#blossom" transform="translate(1170 490) scale(1.35)"/>
+  <use href="#blossom" transform="translate(542 255) scale(.8)"/><use href="#blossom" transform="translate(728 117) scale(.8)"/><use href="#blossom" transform="translate(943 144) scale(.78)"/><use href="#blossom" transform="translate(1114 345) scale(.9)"/><use href="#blossom" transform="translate(482 585) scale(.8)"/><use href="#blossom" transform="translate(1125 585) scale(.85)"/></g>
+  <!-- Gate doors and lanterns -->
+  <path d="M480 879V533q0-145 144-145v491Zm640 0V533q0-145-144-145v491Z" fill="#554a54" fill-opacity=".2" stroke="#705c60" stroke-width="11"/>
+  <g stroke="#d0b58f" stroke-width="6" opacity=".78"><path d="M511 877V544q0-105 94-115v448m484 0V544q0-105-94-115v448"/><path d="M555 438v439m45-451v451m400-439v439m45-451v451"/><path d="M494 550h136m340 0h136"/></g>
+  <use href="#lamp" transform="translate(350 667) scale(1.5)"/><use href="#lamp" transform="translate(1250 667) scale(1.5)"/>
+  <!-- A path home through layers of garden -->
+  <path d="M685 1000Q741 841 746 711t-28-211h164q-47 94-28 211t61 289Z" fill="url(#path)" opacity=".86"/>
+  <path d="M795 998q4-193-3-390" fill="none" stroke="#f4d8bd" stroke-width="4" stroke-dasharray="12 18" opacity=".65"/>
+  <g fill="#253f43"><path d="M0 740q83-112 171 0v260H0zm1450 3q70-131 150 0v257h-150z"/><path d="M74 635q78-147 156 0v265H74zm1300 0q80-145 160 0v265h-160z"/></g>
+  <g><use href="#daisy" transform="translate(47 886) scale(2.4)"/><use href="#blossom" transform="translate(112 947) scale(2.2)"/><use href="#blossom" transform="translate(208 901) scale(1.8)"/><use href="#daisy" transform="translate(317 949) scale(1.7)"/><use href="#blossom" transform="translate(1277 938) scale(1.7)"/><use href="#daisy" transform="translate(1395 900) scale(2.1)"/><use href="#blossom" transform="translate(1510 948) scale(2.3)"/><use href="#blossom" transform="translate(1564 865) scale(1.8)"/></g>
+  <g fill="#ffe8ad"><circle cx="280" cy="428" r="5"/><circle cx="362" cy="344" r="4"/><circle cx="1225" cy="329" r="5"/><circle cx="1310" cy="450" r="4"/><circle cx="590" cy="529" r="3"/><circle cx="1007" cy="478" r="3"/></g>
+</svg>

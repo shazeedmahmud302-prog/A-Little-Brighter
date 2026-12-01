@@ -1,0 +1,25 @@
+/* Storybook garden atmosphere: illustrated scenery, drifting light, and wind in the flowers. */
+.entrance{isolation:isolate;background:#76556d url("assets/entrance-garden.svg") center 54%/cover no-repeat}
+.entrance:before{position:absolute;z-index:0;inset:0;content:"";background:linear-gradient(180deg,#342c4a1c 0%,#814e6c24 56%,#3a414033 100%);pointer-events:none}
+.entrance-copy{padding:25px 30px 23px;border:1px solid #fff3e766;border-radius:27px 27px 20px 20px;background:#fff6ebc9;box-shadow:0 18px 55px #31223a47,inset 0 1px #fff9;backdrop-filter:blur(7px)}
+.entrance-copy .eyebrow{color:#956b76}.entrance-copy h1{color:#59434f}.entrance-copy .soft-text{color:#715c65}.entrance-copy .question{padding:12px 4px;margin:17px 0 12px;border-top:1px solid #c8969870;border-bottom:1px solid #c8969870;color:#624d55}.entrance-copy .hint{color:#806b70}.entrance-copy .hint span{color:#795d66}.gate-scene{display:none}
+.welcome{background:radial-gradient(ellipse at 50% 36%,#fffefa 0,#fbf0ed 65%,#e9dce0 100%)}
+.garden-world{background:#dce8d5 url("assets/flower-meadow.svg") center/100% 100% no-repeat;box-shadow:0 18px 50px #77634b16,inset 0 0 0 1px #fff8}
+.garden-world:before{z-index:1;opacity:0}
+.flowers{z-index:4}
+.flower-head{animation:flower-sway 5s ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
+.flower-stalk{animation:stem-sway 6s ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
+.flower-button:nth-child(3n+1){--delay:-1.2s}.flower-button:nth-child(3n+2){--delay:-3.1s}.flower-button:nth-child(3n){--delay:-4.5s}
+.flower-button.bloom .flower-head{animation:none}
+.firefly{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff0b8;box-shadow:0 0 5px 2px #ffe8a68c,0 0 13px 4px #ffe8a64d;animation:firefly-glow 5s ease-in-out infinite;pointer-events:none}
+.petal{opacity:.34;color:#f1bec8}
+.progress-hint{color:#926e78;font-size:15px}
+@keyframes flower-sway{from{rotate:-3deg}to{rotate:3deg}}
+@keyframes stem-sway{from{rotate:-1.6deg}to{rotate:1.6deg}}
+@keyframes firefly-glow{0%,100%{opacity:.12;scale:.65}45%{opacity:.9;scale:1.15}65%{opacity:.35;scale:.8}}
+@media(max-width:560px){.entrance{background-position:center center}.entrance-copy{padding:20px 18px;border-radius:22px}.garden-world{background-position:center center}.progress-hint{max-width:340px;padding:0 14px;font-size:13px}}
+@media(max-width:560px){.entrance-copy{width:calc(100vw - 32px);max-width:440px;margin-left:auto;margin-right:auto}}
+.entrance-copy{width:calc(100vw - 32px)!important;max-width:440px;min-width:0;flex-shrink:1}
+@media(max-width:560px){.entrance-copy h1{font-size:33px}.entrance-copy .soft-text{max-width:292px;font-size:13px}.entrance-copy .question{font-size:18px;line-height:1.35;padding:8px 0}.entrance-copy{padding:18px 15px}}
+
+.keypad button[data-action="unlock"]{display:grid;place-items:center;border-color:#bf7f8b;background:#b97885;color:#fff8f5}.keypad button[data-action="unlock"]:hover{background:#a96f7b}.keypad button[data-action="unlock"] svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
